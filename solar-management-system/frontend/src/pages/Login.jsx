@@ -3,7 +3,7 @@ import { useState } from "react";
 import axios from "axios";
 import "./Login.css";
 
-const API = "http://localhost:5000/api/auth";
+const API = "http://solar-management-backend-b0k7.onrender.com/api/auth";
 
 function Login() {
   const [isLogin, setIsLogin] = useState(true);

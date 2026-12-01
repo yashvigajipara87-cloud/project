@@ -11,7 +11,7 @@ import {
 } from "lucide-react";
 import "./BillingManagement.css";
 
-const API = "http://localhost:5000/api/bills";
+const API = "http://solar-management-backend-b0k7.onrender.com/api/bills";
 const GST_RATE = 0.12;
 
 function BillingManagement() {

@@ -4,8 +4,8 @@ import axios from "axios";
 import { ShoppingCart, RefreshCw, Sun } from "lucide-react";
 import "./CustomerShop.css";
 
-const PANEL_API = "http://localhost:5000/api/panels";
-const ORDER_API = "http://localhost:5000/api/orders";
+const PANEL_API = "http://solar-management-backend-b0k7.onrender.com/api/panels";
+const ORDER_API = "http://solar-management-backend-b0k7.onrender.com/api/orders";
 
 function CustomerShop() {
   const [panels, setPanels] = useState([]);

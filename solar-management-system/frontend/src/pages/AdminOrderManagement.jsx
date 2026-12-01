@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/api/orders";
+const API_URL = "https://solar-management-backend-b0k7.onrender.com/api/orders";
 
 function AdminOrderManagement() {
   const [orders, setOrders] = useState([]);
