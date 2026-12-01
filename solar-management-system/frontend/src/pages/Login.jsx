@@ -60,9 +60,18 @@ function Login() {
         });
       }
     } catch (error) {
-      setMessage(
-        error.response?.data?.message || "Something went wrong."
-      );
+      if (error.response) {
+        setMessage(
+          error.response.data?.message ||
+            `Authentication request failed (HTTP ${error.response.status}).`
+        );
+      } else if (error.request) {
+        setMessage(
+          `Cannot reach the authentication API at ${API}. Check that the Render backend is deployed and running.`
+        );
+      } else {
+        setMessage(error.message || "Unable to submit. Please try again.");
+      }
     } finally {
       setLoading(false);
     }
