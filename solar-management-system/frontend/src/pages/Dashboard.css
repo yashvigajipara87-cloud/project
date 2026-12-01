@@ -1,0 +1,149 @@
+
+.dashboard-page {
+  min-height: 100vh;
+  background: #f3f7f4;
+  font-family: Arial, sans-serif;
+  color: #183b28;
+}
+
+.dashboard-header {
+  background: #143d2a;
+  color: white;
+  padding: 20px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.dashboard-header h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.dashboard-header p {
+  margin-top: 6px;
+  color: #c8ddcf;
+}
+
+.dashboard-user {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.dashboard-user button {
+  border: none;
+  background: #e5f3e9;
+  color: #176438;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.dashboard-user button:hover {
+  background: #d2e9da;
+}
+
+.dashboard-content {
+  padding: 30px 0;
+}
+
+.dashboard-welcome {
+  max-width: 1200px;
+  width: 90%;
+  margin: 0 auto 25px;
+}
+
+.dashboard-welcome h2 {
+  margin-bottom: 8px;
+}
+
+.dashboard-welcome p {
+  color: #718177;
+}
+
+.customer-content {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.customer-welcome {
+  margin-bottom: 30px;
+}
+
+.customer-welcome h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.customer-welcome p {
+  color: #6b7b70;
+}
+
+.customer-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.customer-card {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.customer-card-icon {
+  font-size: 35px;
+  margin-bottom: 18px;
+}
+
+.customer-card h3 {
+  margin-bottom: 12px;
+}
+
+.customer-card p {
+  color: #708076;
+  line-height: 1.7;
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .dashboard-header {
+    padding: 18px 5%;
+  }
+
+  .dashboard-header h1 {
+    font-size: 21px;
+  }
+
+  .dashboard-user {
+    gap: 10px;
+  }
+
+  .dashboard-user button {
+    padding: 9px 12px;
+  }
+
+  .customer-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .customer-welcome h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-header {
+    align-items: flex-start;
+  }
+
+  .dashboard-user {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+}

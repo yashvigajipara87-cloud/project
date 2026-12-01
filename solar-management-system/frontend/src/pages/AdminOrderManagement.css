@@ -1,0 +1,232 @@
+
+.admin-orders-page {
+  padding: 30px;
+  color: #1e293b;
+}
+
+.admin-orders-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.admin-orders-header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.admin-orders-header p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.orders-refresh-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  background: white;
+  border: 1px solid #dbe3e8;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.order-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.order-summary-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 15px;
+  padding: 22px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.order-summary-card span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.order-summary-card h2 {
+  margin: 12px 0 0;
+  font-size: 30px;
+}
+
+.pending-summary {
+  background: #fffbeb;
+}
+
+.pending-summary h2 {
+  color: #d97706;
+}
+
+.approved-summary {
+  background: #f0fdf4;
+}
+
+.approved-summary h2 {
+  color: #15803d;
+}
+
+.rejected-summary {
+  background: #fef2f2;
+}
+
+.rejected-summary h2 {
+  color: #dc2626;
+}
+
+.admin-orders-table-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.admin-orders-table-card h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 20px;
+  font-size: 20px;
+}
+
+.admin-orders-table-wrapper {
+  overflow-x: auto;
+}
+
+.admin-orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1100px;
+}
+
+.admin-orders-table th,
+.admin-orders-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+  font-size: 14px;
+}
+
+.admin-orders-table th {
+  background: #f8fafc;
+  font-weight: 600;
+}
+
+.admin-orders-table tr:hover {
+  background: #f9fafb;
+}
+
+.order-status-badge {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.order-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.order-approved {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.order-rejected {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.order-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.approve-order-btn,
+.reject-order-btn,
+.delete-order-btn {
+  border: none;
+  padding: 9px 11px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.approve-order-btn {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.reject-order-btn {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.delete-order-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.approve-order-btn:hover {
+  background: #bbf7d0;
+}
+
+.reject-order-btn:hover {
+  background: #fecaca;
+}
+
+.delete-order-btn:hover {
+  background: #e2e8f0;
+}
+
+.approve-order-btn:disabled,
+.reject-order-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.orders-empty {
+  text-align: center;
+  padding: 30px !important;
+  color: #64748b;
+}
+
+@media (max-width: 900px) {
+  .order-summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-orders-page {
+    padding: 15px;
+  }
+
+  .admin-orders-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .order-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-orders-table-card {
+    padding: 16px;
+  }
+}

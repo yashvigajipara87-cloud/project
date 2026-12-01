@@ -1,0 +1,331 @@
+
+.customer-shop {
+  padding: 30px;
+  color: #1e293b;
+}
+
+.shop-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.shop-heading-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #dcfce7;
+  color: #15803d;
+  padding: 10px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.shop-header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.shop-header p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.shop-refresh {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  background: white;
+  border: 1px solid #dbe3e8;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.shop-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #14532d, #16a34a);
+  color: white;
+  padding: 30px;
+  border-radius: 18px;
+  margin-bottom: 30px;
+}
+
+.shop-banner h2 {
+  margin: 0 0 10px;
+  font-size: 24px;
+}
+
+.shop-banner p {
+  margin: 0;
+  color: #dcfce7;
+}
+
+.shop-banner-icon {
+  color: #bbf7d0;
+}
+
+.panel-shop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.shop-panel-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.shop-panel-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.shop-panel-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 150px;
+  background: linear-gradient(135deg, #dcfce7, #f0fdf4);
+  color: #15803d;
+}
+
+.shop-panel-content {
+  padding: 22px;
+}
+
+.shop-panel-content h3 {
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+.panel-capacity {
+  display: inline-block;
+  padding: 7px 12px;
+  background: #ecfdf5;
+  color: #15803d;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.panel-description {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 15px 0;
+  min-height: 45px;
+}
+
+.panel-price {
+  font-size: 25px;
+  font-weight: 700;
+  color: #166534;
+  margin-bottom: 18px;
+}
+
+.order-now-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 13px;
+  background: #15803d;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.order-now-btn:hover {
+  background: #166534;
+}
+
+.order-now-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.shop-message {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 15px;
+  padding: 45px 20px;
+  text-align: center;
+  color: #64748b;
+}
+
+.shop-message h3 {
+  color: #1e293b;
+}
+
+/* CUSTOM SOLAR PANEL REQUEST */
+
+.custom-panel-section {
+  background: white;
+  padding: 28px;
+  margin: 30px 0;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.custom-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  color: #15803d;
+  margin-bottom: 25px;
+}
+
+.custom-panel-heading h2 {
+  color: #1e293b;
+  margin: 0 0 8px;
+  font-size: 23px;
+}
+
+.custom-panel-heading p {
+  color: #64748b;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.custom-panel-form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.custom-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.custom-form-group label {
+  font-weight: 600;
+  color: #334155;
+  font-size: 14px;
+}
+
+.custom-form-group input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 14px;
+  outline: none;
+}
+
+.custom-form-group input:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.1);
+}
+
+.custom-submit-btn {
+  grid-column: 1 / -1;
+  padding: 14px;
+  background: #15803d;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.custom-submit-btn:hover {
+  background: #166534;
+}
+
+.custom-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.custom-panel-note {
+  color: #64748b;
+  font-size: 13px;
+  margin: 15px 0 0;
+}
+
+.available-panel-heading {
+  margin: 35px 0 20px;
+}
+
+.available-panel-heading h2 {
+  margin-bottom: 7px;
+  color: #1e293b;
+}
+
+.available-panel-heading p {
+  color: #64748b;
+  margin: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+  .panel-shop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 850px) {
+  .custom-panel-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .customer-shop {
+    padding: 15px;
+  }
+
+  .shop-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .shop-banner {
+    padding: 20px;
+  }
+
+  .shop-banner h2 {
+    font-size: 20px;
+  }
+
+  .shop-banner-icon {
+    width: 40px;
+  }
+
+  .panel-shop-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .custom-panel-section {
+    padding: 18px;
+  }
+
+  .custom-panel-form {
+    grid-template-columns: 1fr;
+  }
+
+  .custom-panel-heading h2 {
+    font-size: 19px;
+  }
+}

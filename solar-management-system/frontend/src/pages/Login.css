@@ -1,0 +1,263 @@
+
+.auth-page {
+  min-height: 100vh;
+  background: #edf3ee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 1100px;
+  min-height: 620px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #fff;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(20, 61, 42, 0.12);
+}
+
+/* Left visual section */
+
+.auth-visual {
+  position: relative;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(13, 55, 36, 0.95),
+      rgba(37, 116, 66, 0.82)
+    ),
+    url("https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80");
+
+  background-size: cover;
+  background-position: center;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 55px;
+}
+
+.auth-visual-content {
+  max-width: 430px;
+}
+
+.solar-logo {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 75px;
+}
+
+.auth-visual h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.auth-visual p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #e0f0e4;
+}
+
+.solar-highlight {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 45px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.solar-highlight > span {
+  font-size: 32px;
+}
+
+.solar-highlight div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.solar-highlight small {
+  color: #d7eadc;
+}
+
+/* Right form section */
+
+.auth-form-side {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 45px;
+}
+
+.auth-form-container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.auth-heading {
+  margin-bottom: 35px;
+}
+
+.auth-heading h2 {
+  font-size: 30px;
+  color: #173b29;
+  margin-bottom: 12px;
+}
+
+.auth-heading p {
+  color: #7a887e;
+  line-height: 1.6;
+}
+
+.auth-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 22px;
+}
+
+.auth-input-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #304c38;
+}
+
+.auth-input-group input {
+  padding: 14px;
+  border: 1px solid #dce5de;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.auth-input-group input:focus {
+  border-color: #258348;
+  box-shadow: 0 0 0 3px rgba(37, 131, 72, 0.1);
+}
+
+.auth-submit-btn {
+  width: 100%;
+  background: #237c43;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: 0.2s;
+}
+
+.auth-submit-btn:hover {
+  background: #185d33;
+}
+
+.auth-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.auth-message {
+  text-align: center;
+  margin-top: 18px;
+  color: #237c43;
+  word-break: break-word;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 25px;
+  color: #738177;
+  font-size: 14px;
+}
+
+.auth-switch button {
+  border: none;
+  background: transparent;
+  color: #237c43;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 45px;
+  font-size: 12px;
+  color: #9ba69d;
+}
+
+.auth-mobile-logo {
+  display: none;
+}
+
+/* Responsive design */
+
+@media (max-width: 900px) {
+  .auth-card {
+    grid-template-columns: 1fr;
+    max-width: 550px;
+  }
+
+  .auth-visual {
+    min-height: 280px;
+    padding: 35px;
+  }
+
+  .solar-logo {
+    margin-bottom: 30px;
+  }
+
+  .auth-visual h1 {
+    font-size: 32px;
+  }
+
+  .solar-highlight {
+    margin-top: 25px;
+  }
+
+  .auth-form-side {
+    padding: 35px;
+  }
+}
+
+@media (max-width: 500px) {
+  .auth-page {
+    padding: 12px;
+  }
+
+  .auth-card {
+    border-radius: 16px;
+  }
+
+  .auth-visual {
+    min-height: 240px;
+    padding: 25px;
+  }
+
+  .auth-visual h1 {
+    font-size: 28px;
+  }
+
+  .auth-visual p {
+    font-size: 14px;
+  }
+
+  .auth-form-side {
+    padding: 25px;
+  }
+
+  .auth-heading h2 {
+    font-size: 25px;
+  }
+}
