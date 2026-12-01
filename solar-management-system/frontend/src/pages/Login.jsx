@@ -1,11 +1,13 @@
 
 import { useState } from "react";
 import axios from "axios";
+import { useNavigate } from "react-router-dom";
 import "./Login.css";
 
 const API = "https://solar-management-backend-35g3.onrender.com/api/auth";
 
 function Login() {
+  const navigate = useNavigate();
   const [isLogin, setIsLogin] = useState(true);
   const [form, setForm] = useState({
     name: "",
@@ -36,14 +38,9 @@ function Login() {
         localStorage.setItem("token", res.data.token);
         localStorage.setItem("user", JSON.stringify(res.data.user));
 
-        setMessage("Login successful!");
-
-        // Navigate according to the user role
-        if (res.data.user.role === "admin") {
-          window.location.href = "/admin";
-        } else {
-          window.location.href = "/customer";
-        }
+        navigate(res.data.user.role === "admin" ? "/admin" : "/customer", {
+          replace: true,
+        });
       } else {
         const res = await axios.post(`${API}/signup`, {
           name: form.name,
