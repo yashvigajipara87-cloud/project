@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import "./PanelManagement.css";
 
-const API = "http://solar-management-backend-b0k7.onrender.com/api/panels";
+const API = "https://solar-management-backend-b0k7.onrender.com/api/panels";
 
 function PanelManagement() {
   const [panels, setPanels] = useState([]);
